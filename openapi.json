@@ -318,7 +318,7 @@
       "content": {
        "application/json": {
         "schema": {
-         "$ref": "https://blockchains.github.io/blockchainlab-api/v1/schemas/l2-metrics.schema.json"
+         "$ref": "#/components/schemas/Envelope"
         }
        }
       }

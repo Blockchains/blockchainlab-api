@@ -232,7 +232,7 @@ paths:
           content:
             application/json:
               schema:
-                $ref: https://blockchains.github.io/blockchainlab-api/v1/schemas/l2-metrics.schema.json
+                $ref: '#/components/schemas/Envelope'
   /v1/protocols.json:
     get:
       summary: Top 500 DeFi protocols by TVL (USD), excluding CEXs. Snapshot from
